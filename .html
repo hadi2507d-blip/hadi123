@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Stats with Image Section</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+  background:#0d0d0d;
+}
+
+/* MAIN SECTION */
+.main-section{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:50px;
+  gap:30px;
+}
+
+/* LEFT TEXT BOX */
+.text-box{
+  width:55%;
+  border:2px solid #f6b400;
+  padding:30px;
+  border-radius:12px;
+}
+
+.stats{
+  display:flex;
+  justify-content:space-between;
+  text-align:center;
+}
+
+.stats h2{
+  color:#f6b400;
+  font-size:36px;
+}
+
+.stats p{
+  color:#aaa;
+  font-size:14px;
+}
+
+/* RIGHT IMAGE BOX */
+.image-box{
+  width:40%;
+  position:relative;
+}
+
+.image-box img{
+  width:100%;
+  border-radius:15px;
+}
+
+/* TRUSTED PARTNER */
+.trusted{
+  position:absolute;
+  bottom:20px;
+  left:20px;
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.trusted img{
+  width:45px;
+  height:45px;
+  border-radius:50%;
+  border:2px solid #f6b400;
+}
+
+.trusted span{
+  color:white;
+  font-weight:bold;
+}
+
+/* ARROW BUTTON */
+.arrow{
+  position:absolute;
+  right:-20px;
+  top:50%;
+  transform:translateY(-50%);
+  background:#f6b400;
+  width:55px;
+  height:55px;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:22px;
+  cursor:pointer;
+}
+</style>
+
+</head>
+<body>
+
+<div class="main-section">
+
+  <!-- LEFT -->
+  <div class="text-box">
+    <div class="stats">
+      <div>
+        <h2>60+</h2>
+        <p>Team member</p>
+      </div>
+      <div>
+        <h2>3K+</h2>
+        <p>Projects done</p>
+      </div>
+      <div>
+        <h2>100%</h2>
+        <p>Safety</p>
+      </div>
+      <div>
+        <h2>1K+</h2>
+        <p>Client review</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- RIGHT -->
+  <div class="image-box">
+    <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758" alt="image">
+
+    <div class="trusted">
+      <span>10k+ Trusted Partner</span>
+    </div>
+
+    <div class="arrow">→</div>
+  </div>
+
+</div>
+
+</body>
+</html>

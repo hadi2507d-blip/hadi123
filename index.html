@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ventify</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <style>
+        *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background-color: #dbd1d1;
+    color: white;
+}
+
+/* ===== Header ===== */
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 80px;
+    border-bottom: 1px solid #222;
+    background-color: #000;
+}
+
+.logo{
+    color: #ffc400;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 15px;
+}
+
+nav a:hover{
+    color: #ffc400;
+}
+
+.nav-btn{
+    background-color: #ffc400;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* ===== Hero Section ===== */
+.hero{
+    min-height: 90vh;
+    padding: 100px 80px;
+    background:linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),url(ven1.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.welcome{
+    color: #ccc;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.hero h1{
+    font-size: 55px;
+    line-height: 1.2;
+}
+
+.hero h1 span{
+    color: #ffc400;
+}
+
+.desc{
+    max-width: 600px;
+    margin: 20px 0 35px;
+    color: #ccc;
+    font-size: 16px;
+}
+
+/* ===== Buttons ===== */
+.buttons button{
+    padding: 12px 22px;
+    margin-right: 15px;
+    border-radius: 30px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.btn-yellow{
+    background-color: #ffc400;
+    border: none;
+    font-weight: 900;
+    width: auto;
+}
+
+.btn-yellow:hover{
+    background: transparent;
+    color: #ccc;
+    border: 1px solid #ffc400;
+}
+
+.btn-outline{
+    background: transparent;
+    border: 2px solid #ffc400;
+    color: #ccc;
+    font-weight:900;
+}
+
+.btn-outline:hover{
+    background-color: #ffc400;
+    color: #0b0e11;
+}
+
+/* ===== Stats Section ===== */
+.boxes{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 80px auto;
+    width: 85%;
+    padding: 35px 20px;
+    border: 2px solid #ffc400;
+    border-radius: 15px;
+    background: rgba(0,0,0,0.6);
+}
+
+.box{
+    text-align: center;
+}
+
+.box h2{
+    font-size: 42px;
+    color: #ffc400;
+    margin-bottom: 8px;
+}
+
+.box p{
+    color: #ccc;
+    font-size: 15px;
+}
+
+.section{
+    max-width:1100px;
+    margin:80px auto;
+    padding:20px;
+}
+
+.about{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-bottom:20px;
+}
+
+.about span{
+    color:#fbbf24;
+    font-size:18px;
+}
+
+.about h4{
+    font-size:14px;
+    letter-spacing:1px;
+    font-weight:600;
+    color: #000;
+}
+
+h1{
+    font-size:48px;
+    line-height:1.2;
+    margin-bottom:20px;
+}
+
+h1 .yellow{
+    color:#fbbf24;
+}
+
+p{
+    color:#000;
+    max-width:750px;
+    line-height:1.7;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    background:#fbbf24;
+    color:#000;
+    padding:14px 28px;
+    border-radius:40px;
+    text-decoration:none;
+    font-weight:600;
+}
+
+.btn:hover{
+    color: #fff;
+    background-color: #000;
+}
+
+.btn span{
+    background:#000;
+    color:#fff;
+    width:30px;
+    height:30px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:50%;
+}
+
+.no{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 80px auto;
+    width: 85%;
+    padding: 35px 20px;
+    border: 2px solid #000;
+    border-radius: 15px;
+    background-color: #000;
+}
+
+.hah{
+    text-align: center;
+}
+
+.hah h2{
+    font-size: 32px;
+    color: #fff;
+    margin-bottom: 8px;
+}
+
+.services {
+    text-align: center;
+    padding: 60px 5%;
+}
+
+.services h1 {
+    font-size: 40px;
+    font-weight: 800;
+}
+
+.services h1 span {
+    color: #fdb913;
+}
+
+.subtitle {
+    margin: 15px auto 50px;
+    max-width: 700px;
+    color: #555;
+    font-size: 16px;
+}
+
+.cards {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #fff;
+    border-radius: 15px;
+    width: 320px;
+    padding-bottom: 30px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px 15px 0 0;
+}
+
+.world {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 25px;
+    background: #fdb913;
+    color: #000;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+    width: 140px;
+}
+
+.world:hover {
+    background-color: #000;
+    color: #fff;
+}
+
+.gojo{
+    background-color: #000;
+}
+
+.gojo span{
+    color: #fdb913;
+}
+
+
+input{
+    border-radius: 30px;
+    background: transparent;
+    height: 50px;
+    width: 400px;
+    font-weight: 900;
+    color: #fff;
+}
+
+button{
+    border-radius: 30px;
+    background: transparent;
+    height: 50px;
+    width: 190px;
+    font-weight: 900;
+    color: #fff;
+    border: 1px solid #fdb913;
+    cursor: pointer;
+}
+
+.hadi{
+    border-radius: 30px;
+    background-color: #ffc400;
+    height: 50px;
+    width: 190px;
+    font-weight: 900;
+    color: #000;
+    border: 1px solid #fdb913;
+    cursor: pointer;
+}
+
+.hadi:hover{
+    background: transparent;
+    color: #fff;
+    font-weight: 800;
+}
+
+.none{
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),url(image-55.jpg);
+}
+
+.none span{
+    color: #fdb913;
+}
+
+.none p{
+    font-weight: 600;
+    color: #fff;
+}
+
+
+        footer{
+            display: flex;
+            width: auto;
+            background-color: #000;
+            margin-top: 50px;
+        }
+        h3{
+            color: whitesmoke;
+        }
+        a{
+            color: grey;
+            list-style: none;
+            text-decoration: none;
+        }
+        .parttwo{
+            margin-left: 20px;
+        }
+        hr{
+            width: 1300px;
+            margin: 30px;
+        }
+        p{
+            color: gray;
+        }
+        a:hover{
+            color: orangered;
+        }
+        .ooo{
+            padding-left: 20px;
+            padding-right: 60px;
+        }
+       .partthree{
+        color: grey;
+        list-style: none;
+       }
+       h3{
+        text-decoration: underline;
+       }
+ </style>
+</head>
+<body>
+
+<!-- ===== Navbar ===== -->
+<header>
+    <div class="logo">VENTIFY</div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About Us</a>
+        <a href="#">Services</a>
+        <a href="#">Contact Us</a>
+    </nav>
+
+    <button class="nav-btn">Contact Us</button>
+</header>
+
+<!-- ===== Hero Section ===== -->
+<section class="hero">
+
+    <p class="welcome">🔸🔸🔸🔸 WELCOME TO VENTIFY 🔸🔸🔸🔸</p>
+
+    <h1>
+        Advanced Air Conditioning <br>
+        <span>& Ventilation Systems</span>
+    </h1>
+
+    <p class="desc">
+        Ventify provides expert air conditioning and ventilation solutions for
+        residential, commercial, and industrial spaces.
+    </p>
+
+    <div class="buttons">
+        <button class="btn-yellow">View Our Services</button>
+        <button class="btn-outline">Contact Us</button>
+    </div>
+
+    <!-- ===== Stats Section ===== -->
+<section class="boxes">
+
+    <div class="box">
+        <h2>60+</h2>
+        <p>Team member</p>
+    </div>
+
+    <div class="box">
+        <h2>3K+</h2>
+        <p>Projects done</p>
+    </div>
+
+    <div class="box">
+        <h2>100%</h2>
+        <p>Safety</p>
+    </div>
+
+    <div class="box">
+        <h2>1K+</h2>
+        <p>Client review</p>
+    </div>
+
+</section>
+</section>
+<section class="section">
+    
+    <div class="about">
+        <span>🔸🔸🔸🔸</span><h4>ABOUT VENTIFY</h4><span>🔸🔸🔸🔸</span>
+    </div>
+
+    <h1 style="color: #000;">
+       Delivering Reliable <br>
+        <span class="yellow">HVAC Systems</span> <br>
+        for Modern Spaces
+    </h1>
+
+    <p>
+        Ventify specialises in the design, supply, installation, and ongoing
+        maintenance of heating, ventilation, and air conditioning systems.
+        With a focus on quality, safety, and customer satisfaction, we partner
+        with trusted manufacturers and apply industry-leading standards to
+        every project. Our team is experienced in working across diverse
+        environments - from homes and offices to complex commercial facilities.
+    </p>
+
+    <a href="#" class="btn">Read More</a>
+
+</section>
+
+<section class="no">
+    <div class="hah">
+        <h2>Fast & Reliable Service</h2>
+    </div>
+
+    <div class="hah">
+        <h2>Commercial Expertise </h2>
+    </div>
+
+    <div class="hah">
+        <h2>Transparent Pricing</h2>
+    </div>
+    </section>
+
+    
+<section class="services">
+    <h4 style="color: #000; font-weight: 500;">🔸🔸🔸 Our Service 🔸🔸🔸</h4><br><br>
+    <h1 style="color: #000;">
+        Complete Air Conditioning & <br><span>Ventilation</span> Solutions
+    </h1>
+    <p class="subtitle">
+        Our focus is simple: quality workmanship, compliant systems, and long- <br>
+        term reliability. 
+    </p>
+
+    <div class="cards">
+        <!-- Card 1 -->
+        <div class="card">
+            <img src="New-Project-18-1-1024x683.jpg" alt="Air Conditioning">
+            <a href="#" class="world">Read More</a>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card">
+            <img src="New-Project-19-1.jpg" alt="Ducted Systems">
+            <a href="#" class="world">Read More</a>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card">
+            <img src="New-Project-20-1.jpg" alt="Ventilation">
+            <a href="#" class="world">Read More</a>
+        </div>
+    </div>
+</section>
+
+<section class="gojo">
+   <center><h4>🔸🔸🔸🔸Get Start Today 🔸🔸🔸🔸</h4></center><br><br><br>
+   <center><h1>Talk to Us About Your Air & <br> <span>Ventilation Needs</span></h1></center>
+   <center>
+    <label for=""></label>
+    <input type="text" placeholder="Your Email"> <button>Submint</button>
+   </center>
+</section><br><br><br><br><br>
+
+<section class="none">
+    <h4> 🔸Book Now 🔸</h4> <br><br><br>
+    <h1 style="color: #fff;">Book a Service with <br><span>Ventify</span></h1>
+    <p>Get in touch today for a free consultation or quote. </p>
+    <button class="hadi">Book Now!</button><br><br><br><br><br><br><br>
+
+    <footer>
+        <div class="partone">
+            <div class="logo"><img src="PNG-01-1024x391.png" alt="" width="100px" height="90px"></div><br>
+            <ol>
+                <li><a href="">Ventify proudly serves clients across: </a></li>
+                <li><a href="">Wellington </a></li>
+                <li><a href="">Wairarapa </a></li>
+                <li><a href="">Manawatū Region</a></li>
+            </ol>
+        </div>
+
+        <div class="parttwo">
+            <div class="ooo"><h3>Quik links</h3></div>
+            <ul>
+                <li><a href="">Home</a></li>
+                <li><a href="">About Us</a></li>
+                <li><a href="">Services</a></li>
+                <li><a href="">Contact Us</a></li>
+            </ul>
+        </div>
+
+        <div class="partthree">
+            <div class="ooo"><h3>our services</h3></div>
+            <ul>
+                <li><a href="">Air Conditioning</a></li>
+                <li><a href="">Ducted Systems</a></li>
+                <li><a href=""> Ventilation</a></li>
+                <li><a href="">Cold Rooms</a></li>
+                <li><a href="">Servicing </a></li>
+            </ul>
+        </div>
+
+        
+        <div class="partthree">
+            <div class="ooo"><h3>Contact</h3></div>
+            <ul>
+                <li><a href="">098765432</a></li>
+                <li><a href="">hadi2507d@gmail.com</a></li>
+                <li><a href=""> Near jaffria imambargha</a></li>
+            </ul>
+        </div>
+    </footer>
+    </footer>
+</section>
+</section>
+</body>
+</html>
